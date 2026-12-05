@@ -1,0 +1,257 @@
+TAP version 13
+# Subtest: API complete lifecycle: create, compute, export, edit, delete
+ok 1 - API complete lifecycle: create, compute, export, edit, delete
+  ---
+  duration_ms: 416.9655
+  type: 'test'
+  ...
+# Subtest: API bounds bad input, invalid JSON, unknown keys and oversized requests
+ok 2 - API bounds bad input, invalid JSON, unknown keys and oversized requests
+  ---
+  duration_ms: 89.9175
+  type: 'test'
+  ...
+# Subtest: API rejects foreign origins and DNS rebinding; private files never served
+ok 3 - API rejects foreign origins and DNS rebinding; private files never served
+  ---
+  duration_ms: 76.7682
+  type: 'test'
+  ...
+# Subtest: queued jobs can be cancelled, pending jobs cannot be deleted, and queue limits are enforced
+ok 4 - queued jobs can be cancelled, pending jobs cannot be deleted, and queue limits are enforced
+  ---
+  duration_ms: 126.0342
+  type: 'test'
+  ...
+# Subtest: running worker cancellation cannot overwrite cancelled status
+ok 5 - running worker cancellation cannot overwrite cancelled status
+  ---
+  duration_ms: 181.8269
+  type: 'test'
+  ...
+# Subtest: project creation and empty project deletion preserve at least one project
+ok 6 - project creation and empty project deletion preserve at least one project
+  ---
+  duration_ms: 70.6224
+  type: 'test'
+  ...
+# Subtest: all dynamic text escapes script, attribute and entity characters
+ok 7 - all dynamic text escapes script, attribute and entity characters
+  ---
+  duration_ms: 2.5611
+  type: 'test'
+  ...
+# Subtest: number formatting handles signed amplitudes and tiny BER values
+ok 8 - number formatting handles signed amplitudes and tiny BER values
+  ---
+  duration_ms: 26.6885
+  type: 'test'
+  ...
+# Subtest: charts render finite coordinates, escaped names and disconnected zero-error limits
+ok 9 - charts render finite coordinates, escaped names and disconnected zero-error limits
+  ---
+  duration_ms: 52.3096
+  type: 'test'
+  ...
+# Subtest: PRNG is reproducible, bounded, and seed-sensitive
+ok 10 - PRNG is reproducible, bounded, and seed-sensitive
+  ---
+  duration_ms: 4.331
+  type: 'test'
+  ...
+# Subtest: Box-Muller noise has zero mean and unit variance
+ok 11 - Box-Muller noise has zero mean and unit variance
+  ---
+  duration_ms: 16.5313
+  type: 'test'
+  ...
+# Subtest: BPSK has unit average symbol energy and noiseless roundtrip
+ok 12 - BPSK has unit average symbol energy and noiseless roundtrip
+  ---
+  duration_ms: 0.3849
+  type: 'test'
+  ...
+# Subtest: BPSK Monte Carlo agrees with AWGN theory within five sigma
+ok 13 - BPSK Monte Carlo agrees with AWGN theory within five sigma
+  ---
+  duration_ms: 1191.3135
+  type: 'test'
+  ...
+# Subtest: QPSK has unit average symbol energy and noiseless roundtrip
+ok 14 - QPSK has unit average symbol energy and noiseless roundtrip
+  ---
+  duration_ms: 0.2681
+  type: 'test'
+  ...
+# Subtest: QPSK Monte Carlo agrees with AWGN theory within five sigma
+ok 15 - QPSK Monte Carlo agrees with AWGN theory within five sigma
+  ---
+  duration_ms: 563.4306
+  type: 'test'
+  ...
+# Subtest: 16QAM has unit average symbol energy and noiseless roundtrip
+ok 16 - 16QAM has unit average symbol energy and noiseless roundtrip
+  ---
+  duration_ms: 0.4642
+  type: 'test'
+  ...
+# Subtest: 16QAM Monte Carlo agrees with AWGN theory within five sigma
+ok 17 - 16QAM Monte Carlo agrees with AWGN theory within five sigma
+  ---
+  duration_ms: 333.7096
+  type: 'test'
+  ...
+# Subtest: Gray 16QAM adjacent axis levels differ by one bit
+ok 18 - Gray 16QAM adjacent axis levels differ by one bit
+  ---
+  duration_ms: 0.4444
+  type: 'test'
+  ...
+# Subtest: Q function matches independent published standard-normal values
+ok 19 - Q function matches independent published standard-normal values
+  ---
+  duration_ms: 0.2447
+  type: 'test'
+  ...
+# Subtest: BPSK and QPSK have identical AWGN theoretical BER
+ok 20 - BPSK and QPSK have identical AWGN theoretical BER
+  ---
+  duration_ms: 0.3024
+  type: 'test'
+  ...
+# Subtest: 16QAM exact Gray BER tends to 0.5 at vanishing SNR
+ok 21 - 16QAM exact Gray BER tends to 0.5 at vanishing SNR
+  ---
+  duration_ms: 0.1838
+  type: 'test'
+  ...
+# Subtest: BPSK Rayleigh hard decisions agree with analytic fading BER
+ok 22 - BPSK Rayleigh hard decisions agree with analytic fading BER
+  ---
+  duration_ms: 598.7583
+  type: 'test'
+  ...
+# Subtest: QPSK Rayleigh hard decisions agree with analytic fading BER
+ok 23 - QPSK Rayleigh hard decisions agree with analytic fading BER
+  ---
+  duration_ms: 314.2969
+  type: 'test'
+  ...
+# Subtest: nonzero residual phase and Rayleigh 16QAM omit inapplicable references
+ok 24 - nonzero residual phase and Rayleigh 16QAM omit inapplicable references
+  ---
+  duration_ms: 0.2811
+  type: 'test'
+  ...
+# Subtest: positive and negative phase rotate the noiseless constellation symmetrically
+ok 25 - positive and negative phase rotate the noiseless constellation symmetrically
+  ---
+  duration_ms: 86.2158
+  type: 'test'
+  ...
+# Subtest: AWGN EVM matches noise-energy definition
+ok 26 - AWGN EVM matches noise-energy definition
+  ---
+  duration_ms: 214.2146
+  type: 'test'
+  ...
+# Subtest: Wilson interval remains meaningful for zero and all errors
+ok 27 - Wilson interval remains meaningful for zero and all errors
+  ---
+  duration_ms: 0.388
+  type: 'test'
+  ...
+# Subtest: FFT complex sinusoid lands in expected bin and conserves energy
+ok 28 - FFT complex sinusoid lands in expected bin and conserves energy
+  ---
+  duration_ms: 1.0472
+  type: 'test'
+  ...
+# Subtest: PSD is fft-shifted and finite for zero input
+ok 29 - PSD is fft-shifted and finite for zero input
+  ---
+  duration_ms: 0.5778
+  type: 'test'
+  ...
+# Subtest: padding excludes surplus bits in partial final symbol
+ok 30 - padding excludes surplus bits in partial final symbol
+  ---
+  duration_ms: 2.0611
+  type: 'test'
+  ...
+# Subtest: full sweep preserves every configured point, midpoint diagnostics, progress and exact deterministic data
+ok 31 - full sweep preserves every configured point, midpoint diagnostics, progress and exact deterministic data
+  ---
+  duration_ms: 23.5367
+  type: 'test'
+  ...
+# Subtest: decimal sweep avoids floating point accumulation
+ok 32 - decimal sweep avoids floating point accumulation
+  ---
+  duration_ms: 0.35
+  type: 'test'
+  ...
+# Subtest: strict validation rejects malformed, unbounded and excessive workloads
+ok 33 - strict validation rejects malformed, unbounded and excessive workloads
+  ---
+  duration_ms: 1.6125
+  type: 'test'
+  ...
+# Subtest: interrupted real worker is recomputed after service restart with identical numeric output
+ok 34 - interrupted real worker is recomputed after service restart with identical numeric output
+  ---
+  duration_ms: 2978.8743
+  type: 'test'
+  ...
+# Subtest: queue honors the two-worker concurrency limit and eventually drains
+ok 35 - queue honors the two-worker concurrency limit and eventually drains
+  ---
+  duration_ms: 2710.2017
+  type: 'test'
+  ...
+# Subtest: SQLite stores project, experiment metadata, results and notes across reopening
+ok 36 - SQLite stores project, experiment metadata, results and notes across reopening
+  ---
+  duration_ms: 84.4258
+  type: 'test'
+  ...
+# Subtest: restart requeues incomplete running jobs and retains completed jobs
+ok 37 - restart requeues incomplete running jobs and retains completed jobs
+  ---
+  duration_ms: 81.0321
+  type: 'test'
+  ...
+# Subtest: a newer database schema is rejected without downgrading its version
+ok 38 - a newer database schema is rejected without downgrading its version
+  ---
+  duration_ms: 22.637
+  type: 'test'
+  ...
+1..38
+# tests 38
+# suites 0
+# pass 38
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 6024.9717
+# start of coverage report
+# ---------------------------------------------------------------------------------------
+# file       | line % | branch % | funcs % | uncovered lines
+# ---------------------------------------------------------------------------------------
+# server     |        |          |         |
+#  app.js    |  93.24 |    79.82 |  100.00 | 40-41 74-75 155-156 170-172 188-190 199-201
+#  queue.js  |  98.68 |    77.78 |   90.00 | 50
+#  store.js  | 100.00 |    94.74 |  100.00 |
+#  worker.js |  70.59 |    66.67 |  100.00 | 13-17
+# shared     |        |          |         |
+#  dsp.js    | 100.00 |   100.00 |  100.00 |
+#  model.js  | 100.00 |    95.92 |  100.00 |
+# src        |        |          |         |
+#  charts.js | 100.00 |    90.16 |  100.00 |
+#  utils.js  |  75.93 |   100.00 |   37.50 | 9-10 42-43 45-49 51-54
+# ---------------------------------------------------------------------------------------
+# all files  |  95.95 |    89.34 |   94.78 |
+# ---------------------------------------------------------------------------------------
+# end of coverage report

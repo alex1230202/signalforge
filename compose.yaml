@@ -1,0 +1,10 @@
+services:
+  signalforge:
+    build: .
+    ports:
+      - "127.0.0.1:4318:4318"
+    volumes:
+      - signalforge-data:/app/data
+    restart: unless-stopped
+volumes:
+  signalforge-data:

@@ -1,0 +1,69 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> signalforge@1.1.0 check
+> node scripts/check.js
+
+All JavaScript modules passed syntax checks.
+✔ API complete lifecycle: create, compute, export, edit, delete (184.237949ms)
+✔ API bounds bad input, invalid JSON, unknown keys and oversized requests (22.262106ms)
+✔ API rejects foreign origins and DNS rebinding; private files never served (17.436809ms)
+✔ queued jobs can be cancelled, pending jobs cannot be deleted, and queue limits are enforced (24.776093ms)
+✔ running worker cancellation cannot overwrite cancelled status (117.467577ms)
+✔ project creation and empty project deletion preserve at least one project (7.773829ms)
+✔ all dynamic text escapes script, attribute and entity characters (1.255426ms)
+✔ number formatting handles signed amplitudes and tiny BER values (18.415867ms)
+✔ charts render finite coordinates, escaped names and disconnected zero-error limits (30.527077ms)
+✔ PRNG is reproducible, bounded, and seed-sensitive (3.936074ms)
+✔ Box-Muller noise has zero mean and unit variance (13.080141ms)
+✔ BPSK has unit average symbol energy and noiseless roundtrip (0.326443ms)
+✔ BPSK Monte Carlo agrees with AWGN theory within five sigma (304.212668ms)
+✔ QPSK has unit average symbol energy and noiseless roundtrip (0.261986ms)
+✔ QPSK Monte Carlo agrees with AWGN theory within five sigma (152.992875ms)
+✔ 16QAM has unit average symbol energy and noiseless roundtrip (0.325592ms)
+✔ 16QAM Monte Carlo agrees with AWGN theory within five sigma (97.27109ms)
+✔ Gray 16QAM adjacent axis levels differ by one bit (0.35767ms)
+✔ Q function matches independent published standard-normal values (0.269207ms)
+✔ BPSK and QPSK have identical AWGN theoretical BER (0.168965ms)
+✔ 16QAM exact Gray BER tends to 0.5 at vanishing SNR (0.157188ms)
+✔ BPSK Rayleigh hard decisions agree with analytic fading BER (233.512861ms)
+✔ QPSK Rayleigh hard decisions agree with analytic fading BER (107.86015ms)
+✔ nonzero residual phase and Rayleigh 16QAM omit inapplicable references (0.23155ms)
+✔ positive and negative phase rotate the noiseless constellation symmetrically (29.395238ms)
+✔ AWGN EVM matches noise-energy definition (61.850134ms)
+✔ Wilson interval remains meaningful for zero and all errors (0.22541ms)
+✔ FFT complex sinusoid lands in expected bin and conserves energy (0.454566ms)
+✔ PSD is fft-shifted and finite for zero input (0.239041ms)
+✔ padding excludes surplus bits in partial final symbol (0.598995ms)
+✔ full sweep preserves every configured point, midpoint diagnostics, progress and exact deterministic data (6.923113ms)
+✔ decimal sweep avoids floating point accumulation (0.162526ms)
+✔ strict validation rejects malformed, unbounded and excessive workloads (0.626185ms)
+✔ IQ CSV accepts BOM, optional I/Q header, CRLF, and decimal exponents (1.806387ms)
+✔ IQ CSV rejects extra columns, blank interior rows, and nonnumeric values (14.925847ms)
+✔ CF32 decodes interleaved little-endian bytes and rejects broken lengths (1.203227ms)
+✔ Welch uses signed FFT bins, correct rate scaling and sample count (1.575539ms)
+✔ Nyquist tone occupies negative edge, not an extra positive bin (0.335587ms)
+✔ DC settings separate spectral processing from raw RMS and bias metrics (0.564513ms)
+✔ Two-tone fixture recovers both labeled peaks and injected DC (20.475228ms)
+✔ FFT density agrees with direct DFT oracle at positive, negative and DC bins (1.121653ms)
+✔ IQ analysis rejects invalid dimensions, sampling rates and unsupported FFT sizes (1.243367ms)
+✔ interrupted real worker is recomputed after service restart with identical numeric output (932.603261ms)
+✔ queue honors the two-worker concurrency limit and eventually drains (929.610787ms)
+✔ SQLite stores project, experiment metadata, results and notes across reopening (5.407686ms)
+✔ restart requeues incomplete running jobs and retains completed jobs (2.676732ms)
+✔ a newer database schema is rejected without downgrading its version (0.855401ms)
+ℹ tests 47
+ℹ suites 0
+ℹ pass 47
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1980.772451
+Built static application at dist
+Main module: 38.9 KiB; runtime dependencies: 0
+Built-asset smoke check passed.
+npm notice
+npm notice New major version of npm available! 11.19.1 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice

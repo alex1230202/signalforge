@@ -1,0 +1,30 @@
+{
+  "node": "v24.22.1",
+  "platform": "win32",
+  "arch": "x64",
+  "cpu": "AMD Ryzen 7 6800H with Radeon Graphics         ",
+  "engineVersion": "1.0.0",
+  "rows": [
+    {
+      "modulation": "BPSK",
+      "totalBits": 7000000,
+      "elapsedMs": 978,
+      "MbitPerSecond": 7.16,
+      "lastBer": 0
+    },
+    {
+      "modulation": "QPSK",
+      "totalBits": 7000000,
+      "elapsedMs": 552,
+      "MbitPerSecond": 12.68,
+      "lastBer": 0
+    },
+    {
+      "modulation": "16QAM",
+      "totalBits": 7000000,
+      "elapsedMs": 364,
+      "MbitPerSecond": 19.23,
+      "lastBer": 0.000133
+    }
+  ]
+}

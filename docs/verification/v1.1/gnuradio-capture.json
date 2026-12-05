@@ -1,0 +1,29 @@
+{
+  "fixture": "examples/gnuradio-dual-tone.cf32",
+  "provenance": "GNU Radio 3.10.12.0 synthetic flowgraph, no RF hardware",
+  "sha256": "e4d0cf543b3a4fbf0de034d54c718b52e3f66b6ac2a6ff83803fffe051bb86c3",
+  "stats": {
+    "sampleCount": 8192,
+    "sampleRateHz": 48000,
+    "durationSeconds": 0.17066666666666666,
+    "fftSize": 1024,
+    "segments": 15,
+    "resolutionHz": 46.875,
+    "removeDC": true,
+    "rms": 0.7486654864051745,
+    "peakMagnitude": 1.1036757010534473,
+    "dcI": 0.18000001274049282,
+    "dcQ": -0.08999999612569809,
+    "dominantHz": 6000
+  },
+  "strongestLocalPeaksHzAndPSD": [
+    [
+      6000,
+      0.00657635567573145
+    ],
+    [
+      -9000,
+      0.0008191999743319333
+    ]
+  ]
+}

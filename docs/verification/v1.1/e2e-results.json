@@ -1,0 +1,81 @@
+{
+  "browser": "158.0.8127.0",
+  "results": [
+    {
+      "name": "Initial real baseline and all diagnostic charts",
+      "status": "passed",
+      "elapsedMs": 289
+    },
+    {
+      "name": "Create project and run QPSK experiment through the form",
+      "status": "passed",
+      "elapsedMs": 982
+    },
+    {
+      "name": "Notes and renamed experiments persist across refresh",
+      "status": "passed",
+      "elapsedMs": 283
+    },
+    {
+      "name": "Archive search, star filtering and parameter reuse",
+      "status": "passed",
+      "elapsedMs": 1124
+    },
+    {
+      "name": "Comparison of independent persisted experiments",
+      "status": "passed",
+      "elapsedMs": 186
+    },
+    {
+      "name": "JSON, CSV and self-contained HTML report downloads",
+      "status": "passed",
+      "elapsedMs": 569
+    },
+    {
+      "name": "Import validates JSON and safely renders untrusted names",
+      "status": "passed",
+      "elapsedMs": 34
+    },
+    {
+      "name": "Dark mode persists and mobile layouts have no page overflow",
+      "status": "passed",
+      "elapsedMs": 413
+    },
+    {
+      "name": "Destructive operations require a dialog and delete correctly",
+      "status": "passed",
+      "elapsedMs": 142
+    },
+    {
+      "name": "Documentation renders and no browser errors occurred",
+      "status": "passed",
+      "elapsedMs": 54
+    },
+    {
+      "name": "Invalid sweep conditions produce a useful validation error",
+      "status": "passed",
+      "elapsedMs": 95
+    },
+    {
+      "name": "Malformed saved preferences recover without a blank screen",
+      "status": "passed",
+      "elapsedMs": 241
+    },
+    {
+      "name": "IQ dual-tone demo renders signed PSD, waveform and scatter",
+      "status": "passed",
+      "elapsedMs": 4213
+    },
+    {
+      "name": "Local CF32 and CSV through file picker, plus readable failure",
+      "status": "passed",
+      "elapsedMs": 278
+    },
+    {
+      "name": "Import bundled GNU Radio capture without making a write request",
+      "status": "passed",
+      "elapsedMs": 168
+    }
+  ],
+  "consoleErrors": []
+}

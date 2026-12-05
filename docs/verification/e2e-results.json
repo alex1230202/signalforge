@@ -1,0 +1,66 @@
+{
+  "browser": "156.0.4314.50",
+  "results": [
+    {
+      "name": "Initial real baseline and all diagnostic charts",
+      "status": "passed",
+      "elapsedMs": 715
+    },
+    {
+      "name": "Create project and run QPSK experiment through the form",
+      "status": "passed",
+      "elapsedMs": 1828
+    },
+    {
+      "name": "Notes and renamed experiments persist across refresh",
+      "status": "passed",
+      "elapsedMs": 356
+    },
+    {
+      "name": "Archive search, star filtering and parameter reuse",
+      "status": "passed",
+      "elapsedMs": 1100
+    },
+    {
+      "name": "Comparison of independent persisted experiments",
+      "status": "passed",
+      "elapsedMs": 181
+    },
+    {
+      "name": "JSON, CSV and self-contained HTML report downloads",
+      "status": "passed",
+      "elapsedMs": 901
+    },
+    {
+      "name": "Import validates JSON and safely renders untrusted names",
+      "status": "passed",
+      "elapsedMs": 122
+    },
+    {
+      "name": "Dark mode persists and mobile layouts have no page overflow",
+      "status": "passed",
+      "elapsedMs": 553
+    },
+    {
+      "name": "Destructive operations require a dialog and delete correctly",
+      "status": "passed",
+      "elapsedMs": 153
+    },
+    {
+      "name": "Documentation renders and no browser errors occurred",
+      "status": "passed",
+      "elapsedMs": 87
+    },
+    {
+      "name": "Invalid sweep conditions produce a useful validation error",
+      "status": "passed",
+      "elapsedMs": 99
+    },
+    {
+      "name": "Malformed saved preferences recover without a blank screen",
+      "status": "passed",
+      "elapsedMs": 641
+    }
+  ],
+  "consoleErrors": []
+}
